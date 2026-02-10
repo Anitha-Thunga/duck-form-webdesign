@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #9DBEBB;
+  font-family: "Roboto", sans-serif;
+}
+
+.sub-container {
+  display: flex;
+  max-width: 954px;
+  width: 100%;
+  min-height: 594px;
+}
+
+.form-list-color {
+  width: 60%;
+  background-color: #BE0909;
+  padding: 60px;
+  box-sizing: border-box;
+}
+
+.form-image {
+  width: 40%;
+  background-color: #FFB039;
+}
+
+label {
+  display: block;
+  color: #FEFFFF;
+  font-style: normal;
+  font-size: 18px;
+  /*  we need to check*/
+  letter-spacing: 0.02rem;
+  line-height: auto;
+  font-weight: 400px;
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #9DBEBB;
+  background: transparent;
+  outline: none;
+  font-size: 18px;
+  padding: 20px;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  background: transparent;
+  font-size: 18px;
+  padding: 5px;
+  color: #FFFFFF;
+  width: 250px;
+  height: 100px;
+}
+
+input[type=email] {
+  width: 160px;
+  height: 72px;
+}
+
+input[type=] {
+  width: 213px;
+  height: 72px;
+}
+
+button {
+  margin: 50px;
+  padding: 15px 25px 15px 24px;
+  border: none;
+  border-radius: 40px;
+  background-color: #468189;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 400px;
+}
+.form-image{
+  display:flex;
+  max-width:663px;
+  width:100%;
+  min-height:603px;
+}
